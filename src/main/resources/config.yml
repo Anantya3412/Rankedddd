@@ -1,0 +1,21 @@
+animation:
+  duration-seconds: 10
+  fast-interval-ticks: 2
+  tick-sound: UI_BUTTON_CLICK
+  finish-sound: UI_TOAST_CHALLENGE_COMPLETE
+ranks:
+  minimum: 1
+  maximum: 20
+  prefix-format: '&e&l[#{rank}] &r'
+  unranked-prefix: '&e&l[UNRANKED] &r'
+messages:
+  prefix: '&8[&bRECXMC&8] &r'
+  no-permission: '&cYou do not have permission.'
+  usage: '&eUse: /rankedsmp reroll [all|player] | /rankedsmp rank [player] | /rankedsmp reload'
+  already-rolling: '&cThat player is already rolling.'
+  not-enough-ranks: '&cNot enough free rank numbers. Increase ranks.maximum.'
+  player-not-found: '&cPlayer not found.'
+  started-all: '&aReroll started for {count} online players. Existing ranks will also be rerolled!'
+  rolled: '&a{player} received rank &b#{rank}&a!'
+  unranked: '&7{player} is UNRANKED.'
+  reloaded: '&aConfiguration reloaded.'
